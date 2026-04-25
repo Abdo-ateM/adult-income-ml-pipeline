@@ -1,0 +1,7 @@
+{
+    "accuracy": 0.8568942573446617,
+    "f1": 0.6793577981651376,
+    "precision": 0.7324431256181998,
+    "recall": 0.6334473909324209,
+    "report": "              precision    recall  f1-score   support\n\n       <=50K       0.89      0.93      0.91      7431\n        >50K       0.73      0.63      0.68      2338\n\n    accuracy                           0.86      9769\n   macro avg       0.81      0.78      0.79      9769\nweighted avg       0.85      0.86      0.85      9769\n"
+}
